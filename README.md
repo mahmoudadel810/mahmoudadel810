@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E5E57,100:1F3A5F&height=190&section=header&text=Mahmoud%20Adel%20Abdulwahab&fontSize=40&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Backend%20%26%20AI%20Systems&descSize=17&descAlignY=58" width="100%" alt="Mahmoud Adel Abdulwahab, Software Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E5E57,100:1F3A5F&height=190&section=header&text=Mahmoud%20Adel%20Abdulwahab&fontSize=40&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Engineer&descSize=17&descAlignY=58" width="100%" alt="Mahmoud Adel Abdulwahab, Software Engineer" />
 
 <a href="https://github.com/mahmoudadel810">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=Distributed+Node.js+%26+NestJS+backends;AI+agents%2C+RAG+and+tool+calling+in+production;Multi-tenant+SaaS+in+.NET%2C+Rust+and+TypeScript;Arabic-first+products+for+the+Gulf+and+Egypt" alt="What I build" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=Building+products+end+to+end;Scalable+APIs+and+clean+architecture;Web%2C+mobile+and+AI-powered+features;Arabic-first+products+for+the+Gulf+and+Egypt" alt="What I build" />
 </a>
 
 <p>
@@ -16,15 +16,15 @@
 
 ## About me
 
-I'm a backend-focused software engineer with three years of building server-side systems in **Node.js and TypeScript** (NestJS, Express). Day to day I work on a 50+ repository enterprise content platform: distributed microservices over NATS and ActiveMQ, Keycloak-based access control, workflow automation with Temporal and Camunda, and an AI assistant built from domain-scoped sub-agents.
+I'm a software engineer who designs and builds complete products, from the database and APIs to the interfaces people use every day. I care about clean architecture, reliable systems and code that is easy to change, and I enjoy turning complex requirements into simple, well-tested software.
 
-Outside work I build complete products end to end, usually Arabic-first, always deployed, and tested properly.
+I work across the stack and across languages, and I like bringing AI into products where it genuinely helps users.
 
 ```ts
 const mahmoud = {
-  focus: ['Backend architecture', 'AI agents & RAG', 'Multi-tenant SaaS'],
+  focus: ['Software architecture', 'Full-stack products', 'AI-powered features'],
   languages: ['TypeScript', 'C#', 'Rust', 'Python', 'Go'],
-  currently: 'Building production AI features: tool-calling agents, evals, human-in-the-loop',
+  currently: 'Building reliable, user-focused software',
   speaks: ['Arabic (native)', 'English (professional)'],
 };
 ```
