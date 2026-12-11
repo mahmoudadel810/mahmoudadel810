@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E5E57,100:1F3A5F&height=190&section=header&text=Mahmoud%20Adel%20Abdulwahab&fontSize=40&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Engineer&descSize=17&descAlignY=58" width="100%" alt="Mahmoud Adel Abdulwahab, Software Engineer" />
+<img src="assets/header.svg" width="100%" alt="Mahmoud Adel Abdulwahab, Software Engineer" />
 
 <a href="https://github.com/mahmoudadel810">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=Building+products+end+to+end;Scalable+APIs+and+clean+architecture;Web%2C+mobile+and+AI-powered+features;Arabic-first+products+for+the+Gulf+and+Egypt" alt="What I build" />
+  <img src="assets/typing.svg" alt="What I build" />
 </a>
 
 <p>
@@ -130,4 +130,4 @@ Role-based exams for students, teachers and admins, with server-side grading tha
 | **Cloud & DevOps** | AWS, Azure, Vercel, Render, Docker, Kubernetes, CI/CD, Nginx, Linux |
 | **Testing** | Jest, Vitest, Supertest, xUnit, Testcontainers, Playwright |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A5F,100:0E5E57&height=100&section=footer" width="100%" alt="" />
+<img src="assets/footer.svg" width="100%" alt="" />
