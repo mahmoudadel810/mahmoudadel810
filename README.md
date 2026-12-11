@@ -1,80 +1,133 @@
-# 👋 Hi, I'm Mahmoud Adel  
-### 🚀 Passionate Full-Stack Developer from Egypt  
+<div align="center">
 
-I'm a highly motivated **Full-Stack Developer** with a strong foundation in backend development and a growing expertise in frontend technologies. I love building **scalable, high-performance applications** and continuously expanding my knowledge in modern web technologies.  
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E5E57,100:1F3A5F&height=190&section=header&text=Mahmoud%20Adel%20Abdulwahab&fontSize=40&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Backend%20%26%20AI%20Systems&descSize=17&descAlignY=58" width="100%" alt="Mahmoud Adel Abdulwahab, Software Engineer" />
 
+<a href="https://github.com/mahmoudadel810">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=Distributed+Node.js+%26+NestJS+backends;AI+agents%2C+RAG+and+tool+calling+in+production;Multi-tenant+SaaS+in+.NET%2C+Rust+and+TypeScript;Arabic-first+products+for+the+Gulf+and+Egypt" alt="What I build" />
+</a>
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MahmoudAdel810&layout=compact&theme=dark)
+<p>
+  <a href="https://www.linkedin.com/in/mahmoud-adel--"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:ma.adel.810@gmail.com"><b>ma.adel.810@gmail.com</b></a> &nbsp;·&nbsp;
+  Riyadh, Saudi Arabia
+</p>
 
-## 🛠️ Tech Stack:
+</div>
 
-### **💻 Programming Languages:**  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2b%2b&logoColor=white)  
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)  
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)  
+## About me
 
+I'm a backend-focused software engineer with three years of building server-side systems in **Node.js and TypeScript** (NestJS, Express). Day to day I work on a 50+ repository enterprise content platform: distributed microservices over NATS and ActiveMQ, Keycloak-based access control, workflow automation with Temporal and Camunda, and an AI assistant built from domain-scoped sub-agents.
 
-### **🌐 Backend Development:**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+Outside work I build complete products end to end, usually Arabic-first, always deployed, and tested properly.
 
-### **🗄️ Database & ORM:**
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+```ts
+const mahmoud = {
+  focus: ['Backend architecture', 'AI agents & RAG', 'Multi-tenant SaaS'],
+  languages: ['TypeScript', 'C#', 'Rust', 'Python', 'Go'],
+  currently: 'Building production AI features: tool-calling agents, evals, human-in-the-loop',
+  speaks: ['Arabic (native)', 'English (professional)'],
+};
+```
 
-### **☁️ Cloud & DevOps:**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+## Featured projects
 
-### **🖥️ Frontend Development:**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### **🛠️ Tools & Technologies:**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+### [Saknly](https://saknly-ruddy.vercel.app)
+**AI-powered Arabic real estate marketplace**
 
+A LangGraph tool-calling agent on Gemini with RAG search over listing embeddings, SSE streaming and human approval before it acts. Also AI pre-moderation of listings and semantic saved-search alerts on a RabbitMQ worker. 260+ live listings, 220+ API tests.
 
-## 📫 Connect with me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahmoud-adel--)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/[your-profile](https://leetcode.com/u/cyegP0a45F/))
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ma.adel.810@gmail.com)
+`Node.js` `Next.js 15` `LangChain` `LangGraph` `MongoDB` `RabbitMQ`
 
+[Live](https://saknly-ruddy.vercel.app) · [API](https://github.com/mahmoudadel810/Saknly-server) · [Web](https://github.com/mahmoudadel810/Saknly-client)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MahmoudAdel810&show_icons=true&theme=dark)
+</td>
+<td width="50%" valign="top">
 
+### [NexDesk](https://github.com/mahmoudadel810/nexdesk-api)
+**Multi-tenant help desk & SLA management SaaS**
 
+An SLA engine on business hours and holidays per workspace time zone, rule-based automation, email-to-ticket, real-time SignalR notifications and signed webhooks. Web and mobile clients; 450+ unit and integration tests.
 
-![Profile Views](https://komarev.com/ghpvc/?username=MahmoudAdel810&color=blue)
+`C#` `ASP.NET Core 10` `PostgreSQL` `Angular` `Flutter` `SignalR`
 
+[API (live)](https://nexdesk-api.onrender.com/health) · [API](https://github.com/mahmoudadel810/nexdesk-api) · [Web](https://github.com/mahmoudadel810/nexdesk-web) · [Mobile](https://github.com/mahmoudadel810/nexdesk-mobile)
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MahmoudAdel810&theme=react-dark)](https://github.com/MahmoudAdel810)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
+### [Contora](https://contora-web.vercel.app)
+**Multi-tenant document management system**
 
+Organizations design their own document types in a drag-and-drop form builder and keep records with version history, check-out and trash. Strict tenant isolation, Arabic-aware search and Azure OpenAI extraction; 1,700+ tests.
 
+`NestJS` `Angular` `MongoDB` `Azure OpenAI` `Docker`
 
+[Live](https://contora-web.vercel.app) · [API](https://github.com/mahmoudadel810/contora-api) · [Web](https://github.com/mahmoudadel810/contora-web)
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="500">
+</td>
+<td width="50%" valign="top">
 
-## 📚 What I'm Learning Now  
-- 🎭 **Backend Development:** Advanced Node.js, Express.js, Authentication (JWT, OAuth)  
-- 🎨 **Frontend Development:** React.js, Next.js, Tailwind CSS, State Management (Redux/Zustand)  
-- 🏗️ **Database & ORM:** Advanced MongoDB (Aggregation, Indexing), PostgreSQL, Prisma  
-- ☁️ **Cloud & DevOps:** AWS (EC2, S3, Lambda), Docker, Kubernetes, CI/CD Pipelines  
-- ⚙️ **Software Engineering Best Practices:** Clean Code, Design Patterns, Testing (Jest, Mocha)  
-- 🏆 **System Design & Scalability:** Microservices, Caching, Message Queues (RabbitMQ, Kafka)  
- 
+### [Biblio](https://biblio-lms.pages.dev)
+**Bilingual library management platform**
+
+A Rust API with transactional loans, reservations and fines, role-based access, multi-branch transfers, procurement and inventory, plus a bilingual React front end. 105 integration tests on PostgreSQL.
+
+`Rust` `Axum` `SQLx` `PostgreSQL` `React` `TypeScript`
+
+[Live](https://biblio-lms.pages.dev) · [Web](https://github.com/mahmoudadel810/biblio-system-frontend) · API repo private
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Pionner](https://pionner-v21.vercel.app)
+**Bilingual e-commerce store for Saudi Arabia**
+
+RTL storefront with SAR pricing, search suggestions, cart, wishlist and Stripe checkout with webhooks, on an 80-endpoint REST API with an admin dashboard and sales analytics.
+
+`React` `Tailwind` `Node.js` `MongoDB` `Stripe` `Redis`
+
+[Live](https://pionner-v21.vercel.app) · [API](https://github.com/mahmoudadel810/Pionner-Server-Prod-V0.1) · [Web](https://github.com/mahmoudadel810/Pionner-EcommerceProject)
+
+</td>
+<td width="50%" valign="top">
+
+### [Testly](https://testly-sand.vercel.app)
+**Online examination platform**
+
+Role-based exams for students, teachers and admins, with server-side grading that enforces time limits and never exposes answers to the client. Per-role dashboards with Redis caching.
+
+`Node.js` `Angular 19` `NgRx` `MongoDB` `Redis`
+
+[Live](https://testly-sand.vercel.app) · [API](https://github.com/mahmoudadel810/Testly-Server) · [Web](https://github.com/mahmoudadel810/Testly)
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  Also: <a href="https://github.com/mahmoudadel810/rust-vs-node-benchmark"><b>rust-vs-node-benchmark</b></a>, the same REST service in Rust (axum) and Node.js, measured head to head (Rust served 2.3–3.4× the requests).
+</p>
+
+## Tech stack
+
+| Area | Technologies |
+|---|---|
+| **Languages** | TypeScript, JavaScript, C#, Rust, Python, Go, Dart, SQL |
+| **Backend** | Node.js, NestJS, Express, ASP.NET Core (.NET), Axum, REST, GraphQL, SSE, SignalR, microservices, event-driven architecture |
+| **AI** | LangChain, LangGraph, Vercel AI SDK, Azure OpenAI, OpenAI, Anthropic Claude, Google Gemini, RAG and embeddings, tool calling, human-in-the-loop, LLM evals, MCP |
+| **Frontend & mobile** | Angular (signals, zoneless), NgRx, React, Next.js, Flutter, Tailwind CSS, MUI, Arabic RTL |
+| **Data** | MongoDB, PostgreSQL, MySQL, SQL Server, Redis, Elasticsearch, vector search |
+| **Messaging & workflow** | NATS, ActiveMQ, RabbitMQ, Temporal, Camunda Zeebe (BPMN), Hangfire |
+| **Identity & security** | Keycloak, OAuth 2.0, OpenID Connect, JWT, RBAC |
+| **Cloud & DevOps** | AWS, Azure, Vercel, Render, Docker, Kubernetes, CI/CD, Nginx, Linux |
+| **Testing** | Jest, Vitest, Supertest, xUnit, Testcontainers, Playwright |
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A5F,100:0E5E57&height=100&section=footer" width="100%" alt="" />
